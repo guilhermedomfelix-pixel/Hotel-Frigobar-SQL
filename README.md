@@ -29,5 +29,12 @@ A ideia do sistema é funcionar integrado a um **sensor dentro do frigobar**: as
 
 ---
 
+## Resultado Visual
+
+### Modelagem do Banco (Diagrama EER)
+![Diagrama_EER](Diagrama_EER.png)
+
+### Relatório da Recepção em Execução
+![Resultado Consulta Recepção](Resultado_consulta_recepcao.png)
 
 Desenvolvido por **Guilherme Domingos Felix Mendes** — estudante do 1º semestre de Análise e Desenvolvimento de Sistemas (Faculdade FAM), em transição de carreira da hotelaria para a área de TI.
